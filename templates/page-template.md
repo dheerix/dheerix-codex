@@ -1,67 +1,72 @@
-# Topic Title
+# Topic Name
 
-## 🎯 Core Idea
+**Volume:**
+**Chapter:**
+**Version:** 0.1
+**Reading time:**
+**Prerequisites:**
+**Related topics:**
 
-One-sentence summary.
+## Core Idea
 
-## ❓ Why It Exists
+Express the concept in one sentence.
 
-Explain the problem it solves.
+## Why It Exists
 
-## 🧠 Mental Model
+Describe the engineering problem that led to this concept.
 
-Provide an intuitive analogy.
+## Mental Model
 
-## ✍️ Visual Notes
+Give one visual, practical analogy.
 
-- sketch idea here
-- show relationships
-- annotate trade-offs
+## Visual Notes
 
-## 📝 Terminology
+Add a diagram using Mermaid, ASCII, or a linked handwritten-note image.
 
-- Term: short definition
+## Terminology
 
-## ⚙️ Internal Working
+Define only the essential terms.
 
-Describe the mechanism clearly.
+## Internal Working
 
-## 💼 Production Examples
+Explain how the concept works beneath the abstraction.
 
-- Example system or company
-- Why it matters in practice
+## Production Examples
 
-## 🏗 System Design Connection
+Show where the concept appears in real software systems.
 
-Link the idea to architecture decisions.
+## System Design Connection
 
-## ⚖ Trade-offs
+Explain how the concept affects architecture and scalability.
 
-- Advantage
-- Disadvantage
-- When not to use it
+## Trade-offs
 
-## ❌ Common Mistakes
+### Advantages
 
-- Mistake
-- Why it happens
+### Limitations
 
-## 🎤 Interview Answer
+### Avoid It When
 
-A concise 30-60 second explanation.
+## Common Mistakes
 
-## 🧩 Staff Engineer Challenge
+Include implementation mistakes, misconceptions, and interview traps.
 
-A thoughtful follow-up question.
+## Interview Answer
 
-## 🌱 Evolution
+Provide a clear 30–60 second explanation.
 
-How the concept developed over time.
+## Staff Engineer Challenge
 
-## 🔗 Related Concepts
+Ask one question requiring trade-off analysis rather than recall.
 
-- Related topic
+## Evolution
 
-## 🗣 Explain Like an Engineer
+Explain what came before, what problem this solved, and what it enabled next.
 
-A short, memorable explanation for a review or mentoring conversation.
+## Related Concepts
+
+Link to connected pages in the Codex.
+
+## Explain Like an Engineer
+
+Provide one effective and memorable way to communicate the concept in an interview, design review, mentoring session, or stakeholder discussion.

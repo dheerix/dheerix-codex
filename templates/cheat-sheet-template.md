@@ -1,17 +1,41 @@
-# Cheat Sheet: Topic
+# Chapter Cheat Sheet
 
-## One-line Definition
+## Core Concepts
 
-## Core Idea
+ConceptOne-line meaningUse when
 
-## When to Use It
+## Important Comparisons
 
-## When to Avoid It
+Option AOption BDeciding factor
 
-## Key Trade-offs
+## Complexity or Cost
 
-## Common Pitfalls
+OperationTypical costImportant caveat
 
-## Interview One-liner
+## Production Connections
 
-## Memory Trick
+-
+-
+-
+
+## Interview One-Liners
+
+-
+-
+-
+
+## Common Traps
+
+-
+-
+-
+
+## Memory Map
+
+```
+Concept
+  ├── Purpose
+  ├── Mechanics
+  ├── Trade-offs
+  └── Production use
+```

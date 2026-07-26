@@ -1,12 +1,7 @@
 # Volume 01 — Programming Foundations
 
-This chapter set introduces the habits, concepts, and mental models that underpin solid engineering work.
+This volume introduces the core ideas that make software engineering more than just writing code. It begins with the question of what software engineering actually is, then moves into the building blocks of reliable systems.
 
-## Suggested topics
+## Chapters
 
-- variables and state
-- control flow
-- functions and composition
-- modules and boundaries
-- testing and debugging
-- readability and maintainability
+1. [What Is Software Engineering?](01-what-is-software-engineering.md)
