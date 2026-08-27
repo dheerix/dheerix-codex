@@ -1,0 +1,12 @@
+flowchart TD
+    A["Understand the problem"] --> B["Design"]
+    B --> C["Implement"]
+    C --> D["Verify"]
+    D --> E["Deploy"]
+    E --> F["Observe"]
+    F --> G["Learn and maintain"]
+    G --> A
+
+    H["Security, collaboration, and documentation"] -.-> A
+    H -.-> D
+    H -.-> F
